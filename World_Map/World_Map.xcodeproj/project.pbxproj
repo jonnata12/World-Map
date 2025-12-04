@@ -1,0 +1,873 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A25F74FE2EDE1ACA00D73C8D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A25F74FD2EDE1ACA00D73C8D /* WidgetKit.framework */; };
+		A25F75002EDE1ACA00D73C8D /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A25F74FF2EDE1ACA00D73C8D /* SwiftUI.framework */; };
+		A25F750B2EDE1ACC00D73C8D /* HoppyCenterWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A25F74FC2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A280A5C52ED5C2F200DA5163 /* MapboxMaps in Frameworks */ = {isa = PBXBuildFile; productRef = A280A5C42ED5C2F200DA5163 /* MapboxMaps */; };
+		A280A5D02ED62EEE00DA5163 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = A280A5CF2ED62EEE00DA5163 /* FirebaseDatabase */; };
+		A280A5D22ED62FC500DA5163 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = A280A5D12ED62FC500DA5163 /* FirebaseAuth */; };
+		A280A5D42ED62FC500DA5163 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A280A5D32ED62FC500DA5163 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A25F75092EDE1ACC00D73C8D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2816AB12ED102E000EB1B55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A25F74FB2EDE1ACA00D73C8D;
+			remoteInfo = HoppyCenterWidgetsExtension;
+		};
+		A2816AC72ED102E300EB1B55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2816AB12ED102E000EB1B55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2816AB82ED102E000EB1B55;
+			remoteInfo = World_Map;
+		};
+		A2816AD12ED102E300EB1B55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2816AB12ED102E000EB1B55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2816AB82ED102E000EB1B55;
+			remoteInfo = World_Map;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A25F750C2EDE1ACC00D73C8D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A25F750B2EDE1ACC00D73C8D /* HoppyCenterWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A25F74FC2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HoppyCenterWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A25F74FD2EDE1ACA00D73C8D /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		A25F74FF2EDE1ACA00D73C8D /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		A25F75552EDE34A900D73C8D /* HoppyCenterWidgetsExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HoppyCenterWidgetsExtension.entitlements; sourceTree = "<group>"; };
+		A2816AB92ED102E000EB1B55 /* World_Map.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = World_Map.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2816AC62ED102E300EB1B55 /* World_MapTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = World_MapTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2816AD02ED102E300EB1B55 /* World_MapUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = World_MapUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A25F750F2EDE1ACC00D73C8D /* Exceptions for "HoppyCenterWidgets" folder in "HoppyCenterWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A25F74FB2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension */;
+		};
+		A25F75162EDE214E00D73C8D /* Exceptions for "World_Map" folder in "HoppyCenterWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CountryISOMapper.swift,
+				SharedDataManager.swift,
+			);
+			target = A25F74FB2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A25F75012EDE1ACA00D73C8D /* HoppyCenterWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A25F750F2EDE1ACC00D73C8D /* Exceptions for "HoppyCenterWidgets" folder in "HoppyCenterWidgetsExtension" target */,
+			);
+			path = HoppyCenterWidgets;
+			sourceTree = "<group>";
+		};
+		A2816ABB2ED102E000EB1B55 /* World_Map */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A25F75162EDE214E00D73C8D /* Exceptions for "World_Map" folder in "HoppyCenterWidgetsExtension" target */,
+			);
+			path = World_Map;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A25F74F92EDE1ACA00D73C8D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A25F75002EDE1ACA00D73C8D /* SwiftUI.framework in Frameworks */,
+				A25F74FE2EDE1ACA00D73C8D /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816AB62ED102E000EB1B55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A280A5D02ED62EEE00DA5163 /* FirebaseDatabase in Frameworks */,
+				A280A5D42ED62FC500DA5163 /* FirebaseFirestore in Frameworks */,
+				A280A5D22ED62FC500DA5163 /* FirebaseAuth in Frameworks */,
+				A280A5C52ED5C2F200DA5163 /* MapboxMaps in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816AC32ED102E300EB1B55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816ACD2ED102E300EB1B55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A280A5C32ED5C2F200DA5163 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A25F74FD2EDE1ACA00D73C8D /* WidgetKit.framework */,
+				A25F74FF2EDE1ACA00D73C8D /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A2816AB02ED102E000EB1B55 = {
+			isa = PBXGroup;
+			children = (
+				A25F75552EDE34A900D73C8D /* HoppyCenterWidgetsExtension.entitlements */,
+				A2816ABB2ED102E000EB1B55 /* World_Map */,
+				A25F75012EDE1ACA00D73C8D /* HoppyCenterWidgets */,
+				A280A5C32ED5C2F200DA5163 /* Frameworks */,
+				A2816ABA2ED102E000EB1B55 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A2816ABA2ED102E000EB1B55 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2816AB92ED102E000EB1B55 /* World_Map.app */,
+				A2816AC62ED102E300EB1B55 /* World_MapTests.xctest */,
+				A2816AD02ED102E300EB1B55 /* World_MapUITests.xctest */,
+				A25F74FC2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A25F74FB2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A25F75102EDE1ACC00D73C8D /* Build configuration list for PBXNativeTarget "HoppyCenterWidgetsExtension" */;
+			buildPhases = (
+				A25F74F82EDE1ACA00D73C8D /* Sources */,
+				A25F74F92EDE1ACA00D73C8D /* Frameworks */,
+				A25F74FA2EDE1ACA00D73C8D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A25F75012EDE1ACA00D73C8D /* HoppyCenterWidgets */,
+			);
+			name = HoppyCenterWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = HoppyCenterWidgetsExtension;
+			productReference = A25F74FC2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A2816AB82ED102E000EB1B55 /* World_Map */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2816ADA2ED102E300EB1B55 /* Build configuration list for PBXNativeTarget "World_Map" */;
+			buildPhases = (
+				A2816AB52ED102E000EB1B55 /* Sources */,
+				A2816AB62ED102E000EB1B55 /* Frameworks */,
+				A2816AB72ED102E000EB1B55 /* Resources */,
+				A25F750C2EDE1ACC00D73C8D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A25F750A2EDE1ACC00D73C8D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A2816ABB2ED102E000EB1B55 /* World_Map */,
+			);
+			name = World_Map;
+			packageProductDependencies = (
+				A280A5C42ED5C2F200DA5163 /* MapboxMaps */,
+				A280A5CF2ED62EEE00DA5163 /* FirebaseDatabase */,
+				A280A5D12ED62FC500DA5163 /* FirebaseAuth */,
+				A280A5D32ED62FC500DA5163 /* FirebaseFirestore */,
+			);
+			productName = World_Map;
+			productReference = A2816AB92ED102E000EB1B55 /* World_Map.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A2816AC52ED102E300EB1B55 /* World_MapTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2816ADD2ED102E300EB1B55 /* Build configuration list for PBXNativeTarget "World_MapTests" */;
+			buildPhases = (
+				A2816AC22ED102E300EB1B55 /* Sources */,
+				A2816AC32ED102E300EB1B55 /* Frameworks */,
+				A2816AC42ED102E300EB1B55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2816AC82ED102E300EB1B55 /* PBXTargetDependency */,
+			);
+			name = World_MapTests;
+			packageProductDependencies = (
+			);
+			productName = World_MapTests;
+			productReference = A2816AC62ED102E300EB1B55 /* World_MapTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A2816ACF2ED102E300EB1B55 /* World_MapUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2816AE02ED102E300EB1B55 /* Build configuration list for PBXNativeTarget "World_MapUITests" */;
+			buildPhases = (
+				A2816ACC2ED102E300EB1B55 /* Sources */,
+				A2816ACD2ED102E300EB1B55 /* Frameworks */,
+				A2816ACE2ED102E300EB1B55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2816AD22ED102E300EB1B55 /* PBXTargetDependency */,
+			);
+			name = World_MapUITests;
+			packageProductDependencies = (
+			);
+			productName = World_MapUITests;
+			productReference = A2816AD02ED102E300EB1B55 /* World_MapUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A2816AB12ED102E000EB1B55 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					A25F74FB2EDE1ACA00D73C8D = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					A2816AB82ED102E000EB1B55 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					A2816AC52ED102E300EB1B55 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = A2816AB82ED102E000EB1B55;
+					};
+					A2816ACF2ED102E300EB1B55 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = A2816AB82ED102E000EB1B55;
+					};
+				};
+			};
+			buildConfigurationList = A2816AB42ED102E000EB1B55 /* Build configuration list for PBXProject "World_Map" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A2816AB02ED102E000EB1B55;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A280A5C22ED5C2C900DA5163 /* XCRemoteSwiftPackageReference "mapbox-maps-ios" */,
+				A280A5CC2ED62CDA00DA5163 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A2816ABA2ED102E000EB1B55 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A2816AB82ED102E000EB1B55 /* World_Map */,
+				A2816AC52ED102E300EB1B55 /* World_MapTests */,
+				A2816ACF2ED102E300EB1B55 /* World_MapUITests */,
+				A25F74FB2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A25F74FA2EDE1ACA00D73C8D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816AB72ED102E000EB1B55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816AC42ED102E300EB1B55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816ACE2ED102E300EB1B55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A25F74F82EDE1ACA00D73C8D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816AB52ED102E000EB1B55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816AC22ED102E300EB1B55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2816ACC2ED102E300EB1B55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A25F750A2EDE1ACC00D73C8D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A25F74FB2EDE1ACA00D73C8D /* HoppyCenterWidgetsExtension */;
+			targetProxy = A25F75092EDE1ACC00D73C8D /* PBXContainerItemProxy */;
+		};
+		A2816AC82ED102E300EB1B55 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A2816AB82ED102E000EB1B55 /* World_Map */;
+			targetProxy = A2816AC72ED102E300EB1B55 /* PBXContainerItemProxy */;
+		};
+		A2816AD22ED102E300EB1B55 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A2816AB82ED102E000EB1B55 /* World_Map */;
+			targetProxy = A2816AD12ED102E300EB1B55 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A25F750D2EDE1ACC00D73C8D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = HoppyCenterWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HoppyCenterWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HoppyCenterWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jhowsantos.World-Map.HoppyCenterWidgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		A25F750E2EDE1ACC00D73C8D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = HoppyCenterWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HoppyCenterWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HoppyCenterWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jhowsantos.World-Map.HoppyCenterWidgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+		A2816AD82ED102E300EB1B55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A2816AD92ED102E300EB1B55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A2816ADB2ED102E300EB1B55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = World_Map/World_Map.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "World-Map-Info.plist";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jhowsantos.World-Map";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		A2816ADC2ED102E300EB1B55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = World_Map/World_Map.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "World-Map-Info.plist";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jhowsantos.World-Map";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+		A2816ADE2ED102E300EB1B55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jhowsantos.World-MapTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/World_Map.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/World_Map";
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		A2816ADF2ED102E300EB1B55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jhowsantos.World-MapTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/World_Map.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/World_Map";
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+		A2816AE12ED102E300EB1B55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jhowsantos.World-MapUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = World_Map;
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		A2816AE22ED102E300EB1B55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9W853TNK4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jhowsantos.World-MapUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = World_Map;
+				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A25F75102EDE1ACC00D73C8D /* Build configuration list for PBXNativeTarget "HoppyCenterWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A25F750D2EDE1ACC00D73C8D /* Debug */,
+				A25F750E2EDE1ACC00D73C8D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2816AB42ED102E000EB1B55 /* Build configuration list for PBXProject "World_Map" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2816AD82ED102E300EB1B55 /* Debug */,
+				A2816AD92ED102E300EB1B55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2816ADA2ED102E300EB1B55 /* Build configuration list for PBXNativeTarget "World_Map" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2816ADB2ED102E300EB1B55 /* Debug */,
+				A2816ADC2ED102E300EB1B55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2816ADD2ED102E300EB1B55 /* Build configuration list for PBXNativeTarget "World_MapTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2816ADE2ED102E300EB1B55 /* Debug */,
+				A2816ADF2ED102E300EB1B55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2816AE02ED102E300EB1B55 /* Build configuration list for PBXNativeTarget "World_MapUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2816AE12ED102E300EB1B55 /* Debug */,
+				A2816AE22ED102E300EB1B55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A280A5C22ED5C2C900DA5163 /* XCRemoteSwiftPackageReference "mapbox-maps-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mapbox/mapbox-maps-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+		A280A5CC2ED62CDA00DA5163 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A280A5C42ED5C2F200DA5163 /* MapboxMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A280A5C22ED5C2C900DA5163 /* XCRemoteSwiftPackageReference "mapbox-maps-ios" */;
+			productName = MapboxMaps;
+		};
+		A280A5CF2ED62EEE00DA5163 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A280A5CC2ED62CDA00DA5163 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		A280A5D12ED62FC500DA5163 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A280A5CC2ED62CDA00DA5163 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		A280A5D32ED62FC500DA5163 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A280A5CC2ED62CDA00DA5163 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A2816AB12ED102E000EB1B55 /* Project object */;
+}
